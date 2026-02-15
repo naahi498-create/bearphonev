@@ -1,0 +1,30 @@
+{
+	"appId": "com.bearphone.store",
+	"appName": "Bear Phone",
+	"webDir": "dist/public",
+	"server": {
+		"androidScheme": "https"
+	},
+	"plugins": {
+		"StatusBar": {
+			"style": "DARK",
+			"backgroundColor": "#000000"
+		},
+		"SplashScreen": {
+			"launchShowDuration": 2500,
+			"backgroundColor": "#000000",
+			"showSpinner": false,
+			"androidScaleType": "CENTER_CROP"
+		}
+	},
+	"ios": {
+		"contentInset": "automatic",
+		"scrollEnabled": false
+	},
+	"android": {
+		"backgroundColor": "#000000"
+	},
+	"packageClassList": [
+		"StatusBarPlugin"
+	]
+}
